@@ -1,3 +1,7 @@
+Sorry, this wiki is not maintained.
+
+
+
 ### Welcome to the PhoneProfilesPlus wiki!
 
 ![PhoneProfilesPlus featured image](wiki/images/PhoneProfilesPlus_featured_image.png)
